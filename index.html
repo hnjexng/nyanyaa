@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>귀여운 입력창</title>
+  <style>
+    body {
+      background: #ffeef5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: #ff6fa5;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      outline: none;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 15px;
+      background: #ff9ecb;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #ff6fa5;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ff4d88;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>이름을 입력하시오 💖</h2>
+    <input type="text" id="nameInput" placeholder="이름 입력">
+    <br>
+    <button onclick="showName()">확인</button>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function showName() {
+      const name = document.getElementById("nameInput").value;
+      const result = document.getElementById("result");
+
+      if(name === "") {
+        result.innerText = "이름을 입력해줘 😣";
+      } else {
+        result.innerText = name + ", 바보 💢";
+      }
+    }
+  </script>
+
+</body>
+</html>
